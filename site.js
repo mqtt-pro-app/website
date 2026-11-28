@@ -28,6 +28,10 @@
     const mac = /Macintosh|Mac OS X/.test(ua) && !/iPhone|iPod|iPad/.test(ua);
     if (/iPad/.test(ua) || (mac && navigator.maxTouchPoints > 1)) {
       url.searchParams.set('platform', 'ipad');
+      if (url.hostname === 'apps.apple.com') {
+        link.href = url.href.replace(/^https:/, 'itms-apps:');
+        return;
+      }
     } else if (mac) {
       url.searchParams.set('platform', 'mac');
       link.textContent = 'Mac App Store';
