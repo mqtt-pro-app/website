@@ -32,7 +32,7 @@
       <figure class="device-lineup" aria-label="MQTT Pro on Mac, iPad and iPhone">
         <div class="lineup-mac">
           <div class="macbook-display">
-            <img src="assets/hero-mac-dashboard-800.webp" srcset="assets/hero-mac-dashboard-800.webp 800w, assets/hero-mac-dashboard-1920.webp 1920w" sizes="(min-width: 1240px) 795px, 68vw" width="1920" height="1200" fetchpriority="high" alt="Mac dashboard filled with broker status, message activity, sensor readings and a wide power chart.">
+            <img src="assets/hero-mac-dashboard-800.webp" srcset="assets/hero-mac-dashboard-800.webp 800w, assets/hero-mac-dashboard-1920.webp 1920w" sizes="(min-width: 1240px) 795px, 68vw" width="1920" height="1454" fetchpriority="high" alt="Mac dashboard filled with broker status, message activity, sensor readings and a wide power chart.">
           </div>
           <div class="macbook-base" aria-hidden="true"></div>
         </div>
@@ -61,48 +61,61 @@
 
     <section id="screenshots" class="screenshot-section wrap" aria-label="Screenshots">
       <ul class="screenshot-list" role="list">
+          <li id="mac-dashboard"><figure><picture>
+            <source media="(max-width: 580px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)" srcset="assets/screens/iphone-dashboard-720.webp 720w, assets/screens/iphone-dashboard-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
+            <source media="(max-width: 1100px), (pointer: coarse) and (max-width: 1440px)" srcset="assets/screens/ipad-dashboard-1200.webp 1200w, assets/screens/ipad-dashboard-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
+            <img src="assets/screens/mac-multi-window-960.webp" srcset="assets/screens/mac-multi-window-960.webp 960w, assets/screens/mac-multi-window-1800.webp 1800w" sizes="(min-width: 920px) 840px, 94vw" width="2560" height="1600" alt="A dashboard with current readings, a live chart and publishing shortcuts." loading="lazy" decoding="async">
+          </picture>
+            <figcaption>Track sensor readings and trends on a dashboard, and use shortcuts to publish frequently used messages.</figcaption>
+          </figure></li>
           <li id="mac-messages"><figure><picture>
-            <source media="(max-width: 580px)" srcset="assets/screens/iphone-code-editor-720.webp 720w, assets/screens/iphone-code-editor-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
-            <source media="(max-width: 1100px)" srcset="assets/screens/ipad-code-editor-1200.webp 1200w, assets/screens/ipad-code-editor-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
+            <source media="(max-width: 580px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)" srcset="assets/screens/iphone-code-editor-720.webp 720w, assets/screens/iphone-code-editor-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
+            <source media="(max-width: 1100px), (pointer: coarse) and (max-width: 1440px)" srcset="assets/screens/ipad-code-editor-1200.webp 1200w, assets/screens/ipad-code-editor-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
             <img src="assets/screens/mac-code-editor-960.webp" srcset="assets/screens/mac-code-editor-960.webp 960w, assets/screens/mac-code-editor-1800.webp 1800w" sizes="(min-width: 920px) 840px, 94vw" width="2560" height="1600" alt="The message workspace and syntax-highlighted JSON payload editor." loading="lazy" decoding="async">
           </picture>
             <figcaption>Test MQTT 5 request/reply flows with correlation data, message expiry intervals and application-defined user properties.</figcaption>
           </figure></li>
           <li id="mac-charts"><figure><picture>
-            <img src="assets/screens/mac-live-charts-960.webp" srcset="assets/screens/mac-live-charts-960.webp 960w, assets/screens/mac-live-charts-1800.webp 1800w" sizes="(min-width: 920px) 840px, 94vw" width="2560" height="1600" alt="Three Mac chart windows with line, bar and scatter series and a statistical summary of temperature readings." loading="lazy" decoding="async">
+            <source media="(max-width: 580px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)" srcset="assets/screens/iphone-live-charts-720.webp 720w, assets/screens/iphone-live-charts-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
+            <source media="(max-width: 1100px), (pointer: coarse) and (max-width: 1440px)" srcset="assets/screens/ipad-live-charts-1200.webp 1200w, assets/screens/ipad-live-charts-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
+            <img src="assets/screens/mac-live-charts-960.webp" srcset="assets/screens/mac-live-charts-960.webp 960w, assets/screens/mac-live-charts-1800.webp 1800w" sizes="(min-width: 920px) 840px, 94vw" width="2560" height="1600" alt="Live temperature readings in a multi-series line chart, a combined bar and line chart, a scatter plot, and a Value Analysis panel." loading="lazy" decoding="async">
           </picture>
-            <figcaption>Extract telemetry with JSONPath, compare time series across units and trace an outlier back to its MQTT payload.</figcaption>
+            <figcaption>Visualize MQTT data in real time with live charts. Extract numerical data points from JSON payloads using JSONPath and compare multiple time series across different MQTT topics.</figcaption>
           </figure></li>
           <li id="mac-broker"><figure><picture>
-            <source media="(max-width: 580px)" srcset="assets/screens/iphone-professional-720.webp 720w, assets/screens/iphone-professional-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
-            <source media="(max-width: 1100px)" srcset="assets/screens/ipad-professional-1200.webp 1200w, assets/screens/ipad-professional-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
+            <source media="(max-width: 580px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)" srcset="assets/screens/iphone-professional-720.webp 720w, assets/screens/iphone-professional-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
+            <source media="(max-width: 1100px), (pointer: coarse) and (max-width: 1440px)" srcset="assets/screens/ipad-professional-1200.webp 1200w, assets/screens/ipad-professional-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
             <img src="assets/screens/mac-professional-960.webp" srcset="assets/screens/mac-professional-960.webp 960w, assets/screens/mac-professional-1800.webp 1800w" sizes="(min-width: 920px) 840px, 94vw" width="2560" height="1600" alt="Broker configuration with mutual TLS certificates and MQTT 5 settings." loading="lazy" decoding="async">
           </picture>
             <figcaption>Authenticate client and broker with mutual TLS. Tune MQTT 5 session expiry, receive maximum and maximum packet size per connection.</figcaption>
           </figure></li>
           <li id="mac-widgets"><figure><picture>
+            <source media="(max-width: 580px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)" srcset="assets/screens/iphone-widgets-720.webp 720w, assets/screens/iphone-widgets-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
+            <source media="(max-width: 1100px), (pointer: coarse) and (max-width: 1440px)" srcset="assets/screens/ipad-widgets-1200.webp 1200w, assets/screens/ipad-widgets-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
             <img src="assets/screens/mac-native-integrations-960.webp" srcset="assets/screens/mac-native-integrations-960.webp 960w, assets/screens/mac-native-integrations-1800.webp 1800w" sizes="(min-width: 920px) 840px, 94vw" width="2560" height="1600" alt="Native widgets display current readings and charts alongside an automation in Apple Shortcuts." loading="lazy" decoding="async">
           </picture>
             <figcaption>Monitor broker telemetry from native widgets and run threshold-based publishing workflows with Apple Shortcuts.</figcaption>
           </figure></li>
           <li id="mac-logs"><figure><picture>
-            <source media="(max-width: 580px)" srcset="assets/screens/iphone-broker-logs-720.webp 720w, assets/screens/iphone-broker-logs-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
-            <source media="(max-width: 1100px)" srcset="assets/screens/ipad-broker-logs-1200.webp 1200w, assets/screens/ipad-broker-logs-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
+            <source media="(max-width: 580px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)" srcset="assets/screens/iphone-broker-logs-720.webp 720w, assets/screens/iphone-broker-logs-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
+            <source media="(max-width: 1100px), (pointer: coarse) and (max-width: 1440px)" srcset="assets/screens/ipad-broker-logs-1200.webp 1200w, assets/screens/ipad-broker-logs-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
             <img src="assets/screens/mac-broker-logs-960.webp" srcset="assets/screens/mac-broker-logs-960.webp 960w, assets/screens/mac-broker-logs-1800.webp 1800w" sizes="(min-width: 920px) 840px, 94vw" width="2560" height="1600" alt="Timestamped MQTT broker logs with connection and packet events." loading="lazy" decoding="async">
           </picture>
-            <figcaption>Diagnose connection failures and reconnects with timestamped TCP events, MQTT 5 reason codes and exportable broker logs.</figcaption>
+            <figcaption>Inspect timestamped TCP events and MQTT 5 reason codes. On Mac, <a href="guide.html#log-streaming">stream broker events to a local <code>.log</code> file</a> as they arrive.</figcaption>
           </figure></li>
           <li id="image-title"><figure><picture>
+            <source media="(max-width: 580px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)" srcset="assets/screens/iphone-image-decoding-720.webp 720w, assets/screens/iphone-image-decoding-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
+            <source media="(max-width: 1100px), (pointer: coarse) and (max-width: 1440px)" srcset="assets/screens/ipad-image-decoding-1200.webp 1200w, assets/screens/ipad-image-decoding-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
             <img src="assets/screens/mac-payload-inspection-960.webp" srcset="assets/screens/mac-payload-inspection-960.webp 960w, assets/screens/mac-payload-inspection-1800.webp 1800w" sizes="(min-width: 920px) 840px, 94vw" width="2560" height="1600" alt="A decoded house camera image displayed alongside message details." loading="lazy" decoding="async">
           </picture>
-            <figcaption>Inspect nested JSON and XML, examine raw payloads and decode JPEG or PNG camera frames carried over MQTT.</figcaption>
+            <figcaption>The right UI for any payload format, examine raw payloads and decode JPEG or PNG camera frames carried over MQTT.</figcaption>
           </figure></li>
           <li id="sync-title"><figure><picture>
-            <source media="(max-width: 580px)" srcset="assets/screens/iphone-icloud-720.webp 720w, assets/screens/iphone-icloud-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
-            <source media="(max-width: 1100px)" srcset="assets/screens/ipad-icloud-1200.webp 1200w, assets/screens/ipad-icloud-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
+            <source media="(max-width: 580px), (pointer: coarse) and (orientation: landscape) and (max-height: 500px)" srcset="assets/screens/iphone-icloud-720.webp 720w, assets/screens/iphone-icloud-1080.webp 1080w" sizes="calc(100vw - 36px)" width="1320" height="2868">
+            <source media="(max-width: 1100px), (pointer: coarse) and (max-width: 1440px)" srcset="assets/screens/ipad-icloud-1200.webp 1200w, assets/screens/ipad-icloud-1800.webp 1800w" sizes="(min-width: 880px) 840px, 94vw" width="2752" height="2064">
             <img src="assets/screens/mac-icloud-960.webp" srcset="assets/screens/mac-icloud-960.webp 960w, assets/screens/mac-icloud-1800.webp 1800w" sizes="(min-width: 920px) 840px, 94vw" width="2560" height="1600" alt="Saved MQTT configurations across Mac, iPhone and iPad using iCloud." loading="lazy" decoding="async">
           </picture>
-            <figcaption>Sync broker profiles, subscriptions, dashboards, charts and publishing shortcuts through iCloud. Message history stays local to each device.</figcaption>
+            <figcaption>Sync broker profiles, subscriptions, dashboards, charts and publishing shortcuts through iCloud.</figcaption>
           </figure></li>
       </ul>
     </section>
