@@ -21,23 +21,26 @@
     catch { return null; }
   };
   const storeURL = publicURL(config.appStoreURL);
-  if (storeURL) document.querySelectorAll('[data-store-link]').forEach(link => {
+  if (storeURL) {
     const url = new URL(storeURL);
     const ua = navigator.userAgent;
-    // iPadOS Safari can request desktop pages with a Macintosh user agent.
-    const mac = /Macintosh|Mac OS X/.test(ua) && !/iPhone|iPod|iPad/.test(ua);
-    if (/iPad/.test(ua) || (mac && navigator.maxTouchPoints > 1)) {
-      url.searchParams.set('platform', 'ipad');
-      if (url.hostname === 'apps.apple.com') {
-        link.href = url.href.replace(/^https:/, 'itms-apps:');
-        return;
-      }
-    } else if (mac) {
-      url.searchParams.set('platform', 'mac');
-      link.textContent = 'Mac App Store';
+    const isIPhone = /iPhone|iPod/.test(ua);
+    // iPadOS can identify as a Mac when requesting desktop sites.
+    const isIPad = /iPad/.test(ua) || (!isIPhone && /Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+
+    let platform = 'mac';
+    if (isIPad) platform = 'ipad';
+    else if (isIPhone) platform = 'iphone';
+    else if (/Android|Mobile/.test(ua)) platform = null;
+
+    if (platform && url.hostname === 'apps.apple.com') {
+      url.searchParams.set('platform', platform);
     }
-    link.href = url.href;
-  });
+    document.querySelectorAll('[data-store-link]').forEach(link => {
+      link.href = url.href;
+      if (platform === 'mac') link.textContent = 'Mac App Store';
+    });
+  }
   const email = typeof config.supportEmail === 'string' ? config.supportEmail.trim() : '';
   if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     document.querySelectorAll('[data-contact-link]').forEach(link => {
